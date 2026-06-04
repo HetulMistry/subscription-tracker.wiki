@@ -1,50 +1,50 @@
-## 📚 Subscription Tracker
+# 📚 Subscription Tracker
 
-### 🚀 Getting Started
+## 🚀 Getting Started
 
-- [Overview](Overview)
-- [Getting Started](Getting-Started)
-- [Project Structure](Project-Structure)
+- [Overview](https://github.com/HetulMistry/subscription-tracker/wiki)
+  - [Getting Started](https://github.com/HetulMistry/subscription-tracker/wiki/Getting-Started)
+  - [Project Structure](https://github.com/HetulMistry/subscription-tracker/wiki/Project-Structure)
 
-### 🏗️ Architecture
+## 🏗️ Architecture
 
-- [Core Architecture](Core-Architecture)
-- [Request Pipeline and Middleware](Request-Pipeline-and-Middleware)
-- [Data Models](Data-Models)
-- [Database Connection](Database-Connection)
+- [Core Architecture](https://github.com/HetulMistry/subscription-tracker/wiki/Core-Architecture)
+  - [Request Pipeline and Middleware](https://github.com/HetulMistry/subscription-tracker/wiki/Request-Pipeline-and-Middleware)
+  - [Data Models](https://github.com/HetulMistry/subscription-tracker/wiki/Data-Models)
+  - [Database Connection](https://github.com/HetulMistry/subscription-tracker/wiki/Database-Connection)
 
-### 🔌 API
+## 🔌 API
 
-- [API Documentation (Swagger)](<API-Documentation-(Swagger)>)
 - [API Reference](API-Reference)
-- [Authentication API](Authentication-API)
-- [User Management API](User-Management-API)
-- [Subscription API](Subscription-API)
-- [Workflow and Test APIs](Workflow-and-Test-APIs)
+  - [Authentication API](Authentication-API)
+  - [User Management API](User-Management-API)
+  - [Subscription API](Subscription-API)
+  - [Workflow and Test APIs](Workflow-and-Test-APIs)
 
-### 🔐 Security
+## 🔐 Security
 
 - [Security Layer](Security-Layer)
-- [Arcjet Security Middleware](Arcjet-Security-Middleware)
-- [JWT Authentication Middleware](JWT-Authentication-Middleware)
+  - [Arcjet Security Middleware](https://github.com/HetulMistry/subscription-tracker/wiki/Arcjet-Security-Middleware)
+  - [JWT Authentication Middleware](https://github.com/HetulMistry/subscription-tracker/wiki/JWT-Authentication-Middleware)
 
-### ⚙️ Workflows & Notifications
+## ⚙️ Workflows & Notifications
 
 - [Subscription Workflow and Email Notifications](Subscription-Workflow-and-Email-Notifications)
-- [Upstash Workflow Engine](Upstash-Workflow-Engine)
-- [Email Notification System](Email-Notification-System)
+  - [Upstash Workflow Engine](https://github.com/HetulMistry/subscription-tracker/wiki/Upstash-Workflow-Engine)
+  - [Email Notification System](https://github.com/HetulMistry/subscription-tracker/wiki/Email-Notification-System)
 
-### 🛠️ Configuration
+## 🛠️ Configuration
 
-- [Configuration and Environment](Configuration-and-Environment)
-- [Environment Variables](Environment-Variables)
+- [Configuration and Environment](https://github.com/HetulMistry/subscription-tracker/wiki/Configuration-and-Environment)
+  - [Environment Variables](https://github.com/HetulMistry/subscription-tracker/wiki/Environment-Variables)
+  - [API Documentation (Swagger)](<https://github.com/HetulMistry/subscription-tracker/wiki/API-Documentation-(Swagger)>)
 
-### 🧪 Testing
+## 🧪 Testing
 
-- [Testing and Diagnostics](Testing-and-Diagnostics)
-- [Browser Based API Tester](Browser-Based-API-Tester)
-- [Test Controller and Email Diagnostics](Test-Controller-and-Email-Diagnostics)
+- [Testing and Diagnostics](https://github.com/HetulMistry/subscription-tracker/wiki/Testing-and-Diagnostics)
+  - [Browser Based API Tester](https://github.com/HetulMistry/subscription-tracker/wiki/Browser-Based-API-Tester)
+  - [Test Controller and Email Diagnostics](https://github.com/HetulMistry/subscription-tracker/wiki/Test-Controller-and-Email-Diagnostics)
 
 ### 📖 Reference
 
-- [Glossary](Glossary)
+- [Glossary](https://github.com/HetulMistry/subscription-tracker/wiki/Glossary)
